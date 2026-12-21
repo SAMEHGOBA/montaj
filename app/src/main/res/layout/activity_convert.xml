@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="16dp" android:layoutDirection="rtl">
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="🔄 تحويل الصيغة" android:textSize="22sp" android:textStyle="bold"
+        android:layout_marginBottom="14dp"/>
+
+    <Button android:id="@+id/btnPickVideo" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="📹 اختار الفيديو" android:textSize="17sp"/>
+    <TextView android:id="@+id/txtVideo" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="لسه مفيش فيديو" android:textSize="14sp" android:layout_marginBottom="12dp"/>
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="حوّل لـ:" android:textSize="15sp"/>
+    <Spinner android:id="@+id/spinFormat" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"/>
+
+    <ProgressBar android:id="@+id/progressBar" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:max="100" android:visibility="gone"/>
+
+    <TextView android:id="@+id/txtStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="" android:textSize="14sp" android:gravity="center" android:layout_marginBottom="8dp"/>
+
+    <Button android:id="@+id/btnExport" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="✅ تم - حوّل" android:textSize="17sp"/>
+</LinearLayout>

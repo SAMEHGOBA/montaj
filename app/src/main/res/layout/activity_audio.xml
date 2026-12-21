@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="16dp" android:layoutDirection="rtl">
+
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="🎵 إضافة صوت على فيديو" android:textSize="22sp" android:textStyle="bold"
+        android:layout_marginBottom="14dp"/>
+
+    <Button android:id="@+id/btnPickVideo" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="📹 اختار الفيديو" android:textSize="17sp"/>
+    <TextView android:id="@+id/txtVideo" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="لسه مفيش فيديو" android:textSize="14sp" android:layout_marginBottom="12dp"/>
+
+    <Button android:id="@+id/btnPickAudio" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="🎵 اختار الملف الصوتي" android:textSize="17sp"/>
+    <TextView android:id="@+id/txtAudio" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="لسه مفيش صوت" android:textSize="14sp" android:layout_marginBottom="12dp"/>
+
+    <RadioGroup android:id="@+id/modeGroup" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp">
+        <RadioButton android:id="@+id/radioMix" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="دمج: الصوت الجديد مع صوت الفيديو الأصلي" android:textSize="15sp" android:checked="true"/>
+        <RadioButton android:id="@+id/radioReplace" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="استبدال: شيل صوت الفيديو وحط الجديد" android:textSize="15sp"/>
+    </RadioGroup>
+
+    <CheckBox android:id="@+id/chkShortest" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="قص الصوت على طول الفيديو" android:checked="true" android:textSize="15sp"
+        android:layout_marginBottom="16dp"/>
+
+    <ProgressBar android:id="@+id/progressBar" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:max="100" android:visibility="gone"/>
+
+    <TextView android:id="@+id/txtStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="" android:textSize="14sp" android:gravity="center" android:layout_marginBottom="8dp"/>
+
+    <Button android:id="@+id/btnExport" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="✅ تم - صدّر الفيديو" android:textSize="17sp"/>
+</LinearLayout>

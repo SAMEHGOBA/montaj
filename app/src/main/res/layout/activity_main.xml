@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:padding="24dp" android:layoutDirection="rtl">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="مونتاج 🎬" android:textSize="30sp" android:textStyle="bold"
+            android:gravity="center" android:layout_marginBottom="6dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="محرر فيديو بسيط: قص، صوت، صورة، وتحويل صيغ" android:textSize="14sp"
+            android:gravity="center" android:layout_marginBottom="24dp"/>
+
+        <Button android:id="@+id/btnCut" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="✂️ قص الفيديو (أكتر من مقطع)" android:textSize="18sp"
+            android:padding="18dp" android:layout_marginBottom="12dp"/>
+        <Button android:id="@+id/btnAudio" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="🎵 إضافة صوت على فيديو" android:textSize="18sp"
+            android:padding="18dp" android:layout_marginBottom="12dp"/>
+        <Button android:id="@+id/btnImage" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="🖼️ إضافة صورة على فيديو" android:textSize="18sp"
+            android:padding="18dp" android:layout_marginBottom="12dp"/>
+        <Button android:id="@+id/btnConvert" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="🔄 تحويل الصيغة (MP4 / MP3 ...)" android:textSize="18sp"
+            android:padding="18dp" android:layout_marginBottom="12dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="الفيديوهات الناتجة بتتحفظ في: Movies/مونتاج"
+            android:textSize="13sp" android:gravity="center" android:layout_marginTop="18dp"/>
+    </LinearLayout>
+</ScrollView>

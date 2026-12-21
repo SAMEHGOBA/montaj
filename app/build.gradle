@@ -1,0 +1,29 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.samgoba.montaj'
+    compileSdk 34
+    defaultConfig { applicationId "com.samgoba.montaj2"; minSdk 24; targetSdk 34; versionCode 14; versionName "2.11"; ndk { abiFilters 'arm64-v8a' } }
+    signingConfigs { release {
+        // Keystore and passwords stay outside the repo; values come from environment variables.
+        if (System.getenv('MJ_KEYSTORE')) {
+            storeFile file(System.getenv('MJ_KEYSTORE'))
+            storePassword System.getenv('MJ_STORE_PASS')
+            keyAlias System.getenv('MJ_KEY_ALIAS')
+            keyPassword System.getenv('MJ_STORE_PASS')
+        }
+    } }
+    buildTypes { release { minifyEnabled true; shrinkResources true; proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'; signingConfig signingConfigs.release } }
+    packagingOptions { jniLibs { useLegacyPackaging = true } }
+    lint { checkReleaseBuilds false; abortOnError false }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+    implementation 'dev.ffmpegkit-maintained:ffmpeg-kit-full:8.1.9'
+    implementation 'com.alphacephei:vosk-android:0.3.47'
+    implementation 'org.tensorflow:tensorflow-lite:2.16.1'
+    implementation 'androidx.media3:media3-exoplayer:1.4.1'
+    implementation 'androidx.media3:media3-ui:1.4.1'
+    implementation "androidx.media3:media3-transformer:1.4.1"
+    implementation "androidx.media3:media3-effect:1.4.1"
+    implementation "androidx.media3:media3-common:1.4.1"
+}
